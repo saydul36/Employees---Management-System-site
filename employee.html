@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employees - Management System</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .employee-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            padding: 2rem 0;
+        }
+
+        .employee-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .employee-header {
+            background: #3498db;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        .employee-info {
+            padding: 1.5rem;
+        }
+
+        .employee-info p {
+            margin: 0.5rem 0;
+            color: #2c3e50;
+        }
+
+        .search-bar {
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .search-bar input {
+            padding: 0.8rem;
+            width: 80%;
+            max-width: 500px;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .department-tag {
+            display: inline-block;
+            padding: 0.3rem 0.8rem;
+            background: #e8f4f8;
+            color: #3498db;
+            border-radius: 15px;
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="employee.html">Employee</a></li>
+            <li><a href="attendance.html">Attendance</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <section class="hero-section">
+            <h1>Employee Directory</h1>
+            <div class="search-bar">
+                <input type="text" placeholder="Search employees...">
+            </div>
+        </section>
+
+        <div class="employee-grid">
+            <div class="employee-card">
+                <div class="employee-header">
+                    <h3>John Doe</h3>
+                </div>
+                <div class="employee-info">
+                    <p><strong>ID:</strong> EMP001</p>
+                    <p><strong>Position:</strong> Senior Developer</p>
+                    <p><strong>Email:</strong> john.doe@company.com</p>
+                    <p><strong>Phone:</strong> (555) 123-4567</p>
+                    <div class="department-tag">IT Department</div>
+                </div>
+            </div>
+
+            <div class="employee-card">
+                <div class="employee-header">
+                    <h3>Jane Smith</h3>
+                </div>
+                <div class="employee-info">
+                    <p><strong>ID:</strong> EMP002</p>
+                    <p><strong>Position:</strong> Project Manager</p>
+                    <p><strong>Email:</strong> jane.smith@company.com</p>
+                    <p><strong>Phone:</strong> (555) 123-4568</p>
+                    <div class="department-tag">Project Management</div>
+                </div>
+            </div>
+
+            <div class="employee-card">
+                <div class="employee-header">
+                    <h3>Mike Johnson</h3>
+                </div>
+                <div class="employee-info">
+                    <p><strong>ID:</strong> EMP003</p>
+                    <p><strong>Position:</strong> UI Designer</p>
+                    <p><strong>Email:</strong> mike.johnson@company.com</p>
+                    <p><strong>Phone:</strong> (555) 123-4569</p>
+                    <div class="department-tag">Design Team</div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

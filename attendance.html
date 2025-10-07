@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance - Management System</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .attendance-container {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-top: 2rem;
+        }
+
+        .attendance-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .date-picker {
+            padding: 0.5rem;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .attendance-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .attendance-table th,
+        .attendance-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .attendance-table th {
+            background-color: #f8f9fa;
+            color: #2c3e50;
+        }
+
+        .status-badge {
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        .status-present {
+            background-color: #e8f6e8;
+            color: #28a745;
+        }
+
+        .status-absent {
+            background-color: #fce8e8;
+            color: #dc3545;
+        }
+
+        .status-late {
+            background-color: #fff3cd;
+            color: #ffc107;
+        }
+
+        .summary-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .summary-card {
+            background: #f8f9fa;
+            padding: 1rem;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        .summary-card h4 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+        .summary-card .number {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #3498db;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="employee.html">Employee</a></li>
+            <li><a href="attendance.html">Attendance</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <section class="hero-section">
+            <h1>Attendance Tracking</h1>
+        </section>
+
+        <div class="attendance-container">
+            <div class="summary-cards">
+                <div class="summary-card">
+                    <h4>Present</h4>
+                    <div class="number">142</div>
+                </div>
+                <div class="summary-card">
+                    <h4>Absent</h4>
+                    <div class="number">5</div>
+                </div>
+                <div class="summary-card">
+                    <h4>Late</h4>
+                    <div class="number">3</div>
+                </div>
+                <div class="summary-card">
+                    <h4>Total</h4>
+                    <div class="number">150</div>
+                </div>
+            </div>
+
+            <div class="attendance-header">
+                <h2>Daily Attendance Record</h2>
+                <input type="date" class="date-picker" value="2025-10-07">
+            </div>
+
+            <table class="attendance-table">
+                <thead>
+                    <tr>
+                        <th>Employee ID</th>
+                        <th>Name</th>
+                        <th>Department</th>
+                        <th>Check In</th>
+                        <th>Check Out</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>EMP001</td>
+                        <td>John Doe</td>
+                        <td>IT Department</td>
+                        <td>09:00 AM</td>
+                        <td>05:00 PM</td>
+                        <td><span class="status-badge status-present">Present</span></td>
+                    </tr>
+                    <tr>
+                        <td>EMP002</td>
+                        <td>Jane Smith</td>
+                        <td>Project Management</td>
+                        <td>09:30 AM</td>
+                        <td>05:30 PM</td>
+                        <td><span class="status-badge status-late">Late</span></td>
+                    </tr>
+                    <tr>
+                        <td>EMP003</td>
+                        <td>Mike Johnson</td>
+                        <td>Design Team</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td><span class="status-badge status-absent">Absent</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+</body>
+</html>
